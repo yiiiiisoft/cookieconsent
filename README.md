@@ -1,4 +1,4 @@
-# SimCity201
+# estad-stica
 Projeto inicial para outros projetos com [__vue3__](https://vuejs.org/) e [__bootstrap5__](https://getbootstrap.com/)
 
 O esperado de um projeto incial:
